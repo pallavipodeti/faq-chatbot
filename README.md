@@ -1,20 +1,20 @@
 # College Admission FAQ Chatbot
 
-This is a full running FAQ chatbot app for college admission queries.
+College Admission FAQ Chatbot is an interactive NLP-based app that answers student admission queries instantly. It uses NLTK preprocessing, TF-IDF, and cosine similarity to match questions with the best FAQ answer, offering quick help on documents, fees, deadlines, exams, scholarships, hostel facilities, selection status, and more.
 
 ## Features
 
-- Collects college admission FAQs with questions and answers
-- Preprocesses text using NLP techniques:
+- College admission FAQ dataset with questions and answers
+- NLP preprocessing with NLTK:
   - lowercase conversion
   - tokenization
   - punctuation cleaning
   - stop word removal
-  - stemming with NLTK
-- Matches user questions with the most similar FAQ
-- Uses TF-IDF vectorization and cosine similarity
-- Displays the best matching answer in a simple chat UI
-- Shows matched intent and similarity score
+  - stemming
+- FAQ matching using TF-IDF vectorization
+- Cosine similarity for best-answer selection
+- Clean Streamlit chat interface
+- Sample admission questions for quick testing
 
 ## Project Files
 
@@ -34,7 +34,11 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Then open the local URL shown in the terminal.
+Then open the local URL shown in the terminal, usually:
+
+```text
+http://localhost:8501
+```
 
 ## Example Questions
 
@@ -49,8 +53,9 @@ Then open the local URL shown in the terminal.
 ## How It Works
 
 1. The app stores predefined college admission FAQs.
-2. Each FAQ question is preprocessed using NLP.
-3. The processed FAQ questions are converted into TF-IDF vectors.
-4. The user question is also preprocessed and vectorized.
-5. Cosine similarity compares the user question with all FAQ questions.
-6. The chatbot returns the answer for the most similar FAQ.
+2. FAQ questions and user questions are cleaned and tokenized.
+3. Stop words are removed and words are stemmed using NLTK.
+4. Processed FAQ questions are converted into TF-IDF vectors.
+5. The user question is vectorized with the same TF-IDF model.
+6. Cosine similarity compares the user question with all stored FAQs.
+7. The chatbot returns the answer for the most similar FAQ.
