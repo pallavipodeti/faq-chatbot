@@ -1,61 +1,94 @@
-# College Admission FAQ Chatbot
+# 🤖 College Admission FAQ Chatbot
 
-College Admission FAQ Chatbot is an interactive NLP-based app that answers student admission queries instantly. It uses NLTK preprocessing, TF-IDF, and cosine similarity to match questions with the best FAQ answer, offering quick help on documents, fees, deadlines, exams, scholarships, hostel facilities, selection status, and more.
+## 📌 Project Overview
 
-## Features
+The College Admission FAQ Chatbot is an NLP-based application that helps students get instant answers to common admission-related queries. The chatbot matches user questions with a predefined FAQ dataset and returns the most relevant response.
 
-- College admission FAQ dataset with questions and answers
-- NLP preprocessing with NLTK:
-  - lowercase conversion
-  - tokenization
-  - punctuation cleaning
-  - stop word removal
-  - stemming
-- FAQ matching using TF-IDF vectorization
-- Cosine similarity for best-answer selection
-- Clean Streamlit chat interface
-- Sample admission questions for quick testing
+This project was developed as part of the CodeAlpha Artificial Intelligence Internship.
 
-## Project Files
+---
 
-- `app.py` - main Streamlit chatbot app
-- `requirements.txt` - required Python packages
-- `README.md` - setup and usage instructions
+## 🚀 Features
 
-## Install Requirements
+* Interactive chatbot interface
+* Answers admission-related questions instantly
+* NLP-based text preprocessing
+* TF-IDF vectorization
+* Cosine similarity matching
+* User-friendly interface
+
+---
+
+## 🛠 Technologies Used
+
+* Python
+* Streamlit
+* NLTK
+* Scikit-learn
+* Pandas
+
+---
+
+## 📂 Project Structure
+
+faq-chatbot/
+
+├── app.py
+
+├── requirements.txt
+
+├── README.md
+
+└── faq_data.csv
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/pallavipodeti/CodeAlpha_FAQ_Chatbot.git
+```
+
+### 2. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run the App
+### 3. Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-Then open the local URL shown in the terminal, usually:
+---
 
-```text
-http://localhost:8501
-```
+## 🎯 How It Works
 
-## Example Questions
+1. User enters a question.
+2. The chatbot preprocesses the text using NLTK.
+3. TF-IDF vectorization converts text into numerical features.
+4. Cosine similarity finds the most relevant FAQ.
+5. The chatbot returns the best matching answer.
 
-- What documents are required for admission?
-- How can I apply for admission?
-- What is the last date to apply?
-- Is there an entrance exam?
-- Are scholarships available?
-- Is hostel facility available?
-- How will I know if I am selected?
+---
 
-## How It Works
+## 📸 Screenshots
 
-1. The app stores predefined college admission FAQs.
-2. FAQ questions and user questions are cleaned and tokenized.
-3. Stop words are removed and words are stemmed using NLTK.
-4. Processed FAQ questions are converted into TF-IDF vectors.
-5. The user question is vectorized with the same TF-IDF model.
-6. Cosine similarity compares the user question with all stored FAQs.
-7. The chatbot returns the answer for the most similar FAQ.
+Add project screenshots here after uploading them to GitHub.
+
+---
+
+## 👨‍💻 Author
+
+Pallavi Podeti
+
+GitHub: https://github.com/pallavipodeti
+
+---
+
+## 🏆 Internship
+
+CodeAlpha Artificial Intelligence Internship
